@@ -1,0 +1,265 @@
+/* Payment Page Styles */
+.payment-container {
+  min-height: 100vh;
+  background: #F8F8F8;
+  width: 100%;
+}
+
+/* Container */
+.container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+/* Payment Form Section */
+.payment-form-section {
+  padding: 40px 0 80px;
+  background: white;
+}
+
+.payment-form-wrapper {
+  max-width: 100%;
+}
+
+.payment-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 24px 0;
+}
+
+/* Service Info */
+.service-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.service-icon-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.service-name-payment {
+  font-size: 14px;
+  font-weight: 400;
+  color: #333;
+  margin: 0;
+}
+
+/* Form */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  left: 16px;
+  color: #999;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.input-icon svg {
+  display: block;
+}
+
+.payment-input {
+  width: 100%;
+  padding: 12px 40px 12px 50px;
+  border: 1px solid #D1D5DB;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #333;
+  box-sizing: border-box;
+  background: #F8F8F8;
+  cursor: not-allowed;
+}
+
+.payment-input:focus {
+  outline: none;
+  border-color: #D1D5DB;
+}
+
+.payment-button {
+  width: 100%;
+  padding: 12px;
+  background: #F13B2F;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.payment-button:hover:not(:disabled) {
+  background: #D32F2F;
+}
+
+.payment-button:disabled {
+  background: #DCDCDC;
+  color: #A0A0A0;
+  cursor: not-allowed;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 8px;
+  padding: 40px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+}
+
+.modal-icon-wrapper {
+  margin: 0 auto 20px;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-logo {
+  width: 50px;
+  height: 50px;
+}
+
+.modal-text {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 8px 0;
+}
+
+.modal-amount {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 20px 0;
+}
+
+.success-text {
+  margin-top: -12px;
+  margin-bottom: 24px;
+}
+
+.failed-text {
+  margin-top: -12px;
+  margin-bottom: 24px;
+}
+
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.modal-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.modal-button.confirm {
+  background: #F13B2F;
+  color: white;
+}
+
+.modal-button.confirm:hover:not(:disabled) {
+  background: #D32F2F;
+}
+
+.modal-button.confirm:disabled {
+  background: #E0E0E0;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.modal-button.cancel {
+  background: white;
+  color: #F13B2F;
+  border: 1px solid #E0E0E0;
+}
+
+.modal-button.cancel:hover {
+  background: #F8F8F8;
+}
+
+.modal-button.back {
+  background: transparent;
+  color: #F13B2F;
+  font-weight: 700;
+}
+
+.modal-button.back:hover {
+  color: #D32F2F;
+}
+
+.loading {
+  text-align: center;
+  padding: 100px 20px;
+  font-size: 18px;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .service-name-payment {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .service-name-payment {
+    font-size: 14px;
+  }
+}

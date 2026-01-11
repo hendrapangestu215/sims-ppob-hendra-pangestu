@@ -1,0 +1,163 @@
+/* Profile and Balance Section */
+.profile-balance-section {
+  background: white;
+  padding: 60px 0;
+}
+
+.profile-balance-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* Profile Info */
+.profile-avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid #E0E0E0;
+  object-fit: cover;
+}
+
+.profile-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.greeting {
+  font-size: 18px;
+  color: #666;
+  margin: 0;
+}
+
+.profile-name {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+/* Balance Card */
+.balance-card {
+  position: relative;
+  width: 100%;
+  height: 170px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(241, 59, 47, 0.2);
+}
+
+.balance-bg {
+  position: absolute !important;
+  width: 100%;
+  height: 140%;
+  object-fit: cover;
+  object-position: top;
+  top: 0;
+  left: 0;
+}
+
+.balance-content {
+  position: relative;
+  z-index: 1;
+  padding: 30px 40px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  height: 100%;
+}
+
+.balance-label {
+  font-size: 18px;
+  color: white;
+  margin: 0 0 4px 0;
+  font-weight: 400;
+}
+
+.balance-amount {
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.balance-toggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  padding: 0;
+  margin-top: 10px;
+  transition: opacity 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+}
+
+.balance-toggle:hover {
+  opacity: 0.9;
+}
+
+.balance-eye-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-balance-wrapper {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .profile-info {
+    gap: 12px;
+  }
+
+  .profile-name {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-name {
+    font-size: 20px;
+  }
+
+  .greeting {
+    font-size: 14px;
+  }
+
+  .profile-avatar {
+    width: 56px;
+    height: 56px;
+  }
+
+  .balance-card {
+    height: 140px;
+  }
+
+  .balance-content {
+    padding: 20px;
+  }
+
+  .balance-label {
+    font-size: 16px;
+  }
+
+  .balance-amount {
+    font-size: 24px !important;
+  }
+
+  .balance-toggle {
+    font-size: 14px;
+  }
+}
